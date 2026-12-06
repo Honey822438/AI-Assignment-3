@@ -155,7 +155,7 @@ Data: Clean Set B.
 ---
 
 ## M5 — Final ranking, report and demo prep (both)
-- [ ] **T11**: Rank, Model, Test accuracy, Test Macro-F1, Villain recall, Beats baseline? Ranked by test Macro-F1 (gap < 0.01 → higher Villain recall ranks higher).
+- [x] **T11**: Rank, Model, Test accuracy, Test Macro-F1, Villain recall, Beats baseline? Ranked by test Macro-F1 (gap < 0.01 → higher Villain recall ranks higher).
 - [ ] All G1–G16 and T1–T11 present, numbered, titled, with 1–2 sentence captions.
 - [ ] Q1–Q12 answered with real numbers from the outputs.
 - [ ] Restart & Run All passes cleanly.
