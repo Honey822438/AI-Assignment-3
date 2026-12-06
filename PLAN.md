@@ -23,8 +23,8 @@ Each person must still be able to explain the other's part at the demo.
 ---
 
 ## M0 — Setup
-- [ ] Create the `my_project/` structure (see CLAUDE.md). Put `train.csv` and `test.csv` in `data/`.
-- [ ] Notebook `superhero_project.ipynb`. Imports, `RANDOM_STATE = 42`, colour constants, `FEATURES` list of the 6 score columns.
+- [x] Create the `my_project/` structure (see CLAUDE.md). Put `train.csv` and `test.csv` in `data/`.
+- [x] Notebook `superhero_project.ipynb`. Imports, `RANDOM_STATE = 42`, colour constants, `FEATURES` list of the 6 score columns.
 
 **Demo, be ready to explain:** why we fix a random seed (reproducibility).
 
